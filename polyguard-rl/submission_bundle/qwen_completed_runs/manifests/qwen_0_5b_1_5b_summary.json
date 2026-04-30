@@ -1,0 +1,50 @@
+[
+  {
+    "key": "qwen_0_5b",
+    "label": "Qwen 0.5B",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "run_id": "qwen-qwen2-5-0-5b-instruct",
+    "remote_completed_command_count": 6,
+    "remote_sft_completed": true,
+    "remote_grpo_completed": true,
+    "remote_ablation_completed": true,
+    "local_available_files": [
+      "run_metadata.json",
+      "sft_trl_run.json",
+      "sft_history.json",
+      "postsave_inference_sft.json"
+    ],
+    "local_sft_backend": "trl_transformers",
+    "local_sft_examples_used": 2000,
+    "local_sft_train_loss": 0.19233327957964502,
+    "local_sft_train_runtime": 234.6302,
+    "local_sft_samples_per_second": 17.048,
+    "local_postsave_valid_rate": 1.0,
+    "local_postsave_avg_reward": 0.726,
+    "local_postsave_avg_latency_seconds": 1.839
+  },
+  {
+    "key": "qwen_1_5b",
+    "label": "Qwen 1.5B",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "run_id": "qwen-qwen2-5-1-5b-instruct",
+    "remote_completed_command_count": 6,
+    "remote_sft_completed": true,
+    "remote_grpo_completed": true,
+    "remote_ablation_completed": true,
+    "local_available_files": [
+      "run_metadata.json",
+      "sft_trl_run.json",
+      "sft_history.json",
+      "postsave_inference_sft.json"
+    ],
+    "local_sft_backend": "trl_transformers",
+    "local_sft_examples_used": 2000,
+    "local_sft_train_loss": 0.11515871361242898,
+    "local_sft_train_runtime": 483.7085,
+    "local_sft_samples_per_second": 8.269,
+    "local_postsave_valid_rate": 1.0,
+    "local_postsave_avg_reward": 0.726,
+    "local_postsave_avg_latency_seconds": 2.158
+  }
+]

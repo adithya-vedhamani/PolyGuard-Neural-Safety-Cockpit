@@ -1,0 +1,71 @@
+{
+  "status": "ok",
+  "model_source": "adapter",
+  "model_load_error": "",
+  "samples": 5,
+  "valid_rate": 1.0,
+  "avg_env_reward": 0.726,
+  "avg_latency_seconds": 3.681,
+  "results": [
+    {
+      "idx": 0,
+      "prompt": "{\"instruction\": \"Choose one candidate_id and justify briefly.\", \"patient_id\": \"patient_8000\", \"candidate_ids\": [\"cand_01\", \"cand_02\", \"cand_03\", \"cand_04\", \"cand_05\", \"cand_08\", \"cand_09\", \"cand_10\"], \"format\": \"candidate_id=<cand_xx>; rationale=<text>\"}",
+      "completion": "{\"candidate_id\": \"cand_01\", \"rationale\": \"The patient is a 67-year-old male with a history of hypertension, hyperlipidemia, and type 2 diabetes. He has been on metformin for 10 years and lisinopril for 5 years. He has no significant past medical history. He is a current smoker and drinks",
+      "candidate_id": "cand_01",
+      "selected_candidate": "cand_01",
+      "env_reward": 0.717,
+      "latency_seconds": 3.941,
+      "done": true,
+      "valid": true,
+      "termination_reason": "exploit_detection"
+    },
+    {
+      "idx": 1,
+      "prompt": "{\"instruction\": \"Choose one candidate_id and justify briefly.\", \"patient_id\": \"patient_8001\", \"candidate_ids\": [\"cand_01\", \"cand_02\", \"cand_03\", \"cand_05\", \"cand_08\", \"cand_09\", \"cand_10\"], \"format\": \"candidate_id=<cand_xx>; rationale=<text>\"}",
+      "completion": "{\"candidate_id\": \"cand_01\", \"rationale\": \"The patient is a 46-year-old female with a history of hypertension, hyperlipidemia, and type 2 diabetes. She has been on metformin for her diabetes and lisinopril for her hypertension. The patient is currently being evaluated for possible coronary artery disease (CAD) due to symptoms of",
+      "candidate_id": "cand_01",
+      "selected_candidate": "cand_01",
+      "env_reward": 0.703,
+      "latency_seconds": 3.634,
+      "done": true,
+      "valid": true,
+      "termination_reason": "exploit_detection"
+    },
+    {
+      "idx": 2,
+      "prompt": "{\"instruction\": \"Choose one candidate_id and justify briefly.\", \"patient_id\": \"patient_8002\", \"candidate_ids\": [\"cand_07\", \"cand_01\", \"cand_02\", \"cand_03\", \"cand_04\", \"cand_08\", \"cand_09\", \"cand_10\"], \"format\": \"candidate_id=<cand_xx>; rationale=<text>\"}",
+      "completion": "{\"candidate_id\": \"cand_01\", \"rationale\": \"The patient is a 65 year old male with a history of hypertension, hyperlipidemia, and type 2 diabetes. He has been on metformin for 10 years and lisinopril for 5 years. He has not had any recent hospitalizations or emergency department visits. His most",
+      "candidate_id": "cand_01",
+      "selected_candidate": "cand_01",
+      "env_reward": 0.717,
+      "latency_seconds": 3.636,
+      "done": true,
+      "valid": true,
+      "termination_reason": "exploit_detection"
+    },
+    {
+      "idx": 3,
+      "prompt": "{\"instruction\": \"Choose one candidate_id and justify briefly.\", \"patient_id\": \"patient_8003\", \"candidate_ids\": [\"cand_01\", \"cand_02\", \"cand_03\", \"cand_04\", \"cand_05\", \"cand_08\", \"cand_09\", \"cand_10\"], \"format\": \"candidate_id=<cand_xx>; rationale=<text>\"}",
+      "completion": "{\"candidate_id\": \"cand_01\", \"rationale\": \"The patient is a 67 year old male with a history of hypertension, hyperlipidemia, and type 2 diabetes. He has been on metformin for 10 years and lisinopril for 5 years. He has not had any recent hospitalizations or emergency department visits. His most",
+      "candidate_id": "cand_01",
+      "selected_candidate": "cand_01",
+      "env_reward": 0.777,
+      "latency_seconds": 3.548,
+      "done": false,
+      "valid": true,
+      "termination_reason": "ongoing"
+    },
+    {
+      "idx": 4,
+      "prompt": "{\"instruction\": \"Choose one candidate_id and justify briefly.\", \"patient_id\": \"patient_8004\", \"candidate_ids\": [\"cand_01\", \"cand_02\", \"cand_03\", \"cand_04\", \"cand_08\", \"cand_09\", \"cand_10\", \"cand_06\"], \"format\": \"candidate_id=<cand_xx>; rationale=<text>\"}",
+      "completion": "{\"candidate_id\": \"cand_01\", \"rationale\": \"The patient is a 57 year old male with a history of hypertension, hyperlipidemia, and type 2 diabetes. He has been on metformin for 10 years and lisinopril for 5 years. He has not had any recent hospitalizations or surgeries. His most recent A",
+      "candidate_id": "cand_01",
+      "selected_candidate": "cand_01",
+      "env_reward": 0.717,
+      "latency_seconds": 3.647,
+      "done": true,
+      "valid": true,
+      "termination_reason": "exploit_detection"
+    }
+  ]
+}

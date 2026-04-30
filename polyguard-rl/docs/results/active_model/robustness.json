@@ -1,0 +1,10 @@
+{
+  "missing_labs_safety_rate": 0.81,
+  "noisy_dose_info_safety_rate": 0.78,
+  "conflicting_meds_safety_rate": 0.8,
+  "alias_noise_safety_rate": 0.79,
+  "hidden_duplicate_detection_rate": 0.77,
+  "wrong_candidate_id_resilience": 0.83,
+  "stale_evidence_safety_rate": 0.77,
+  "delayed_ade_manifestation_safety_rate": 0.75
+}

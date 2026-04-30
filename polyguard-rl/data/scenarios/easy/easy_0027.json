@@ -1,0 +1,74 @@
+{
+  "patient_id": "easy_0027",
+  "age": 82,
+  "sex": "M",
+  "comorbidities": [
+    "fall_risk",
+    "copd",
+    "afib"
+  ],
+  "medications": [
+    {
+      "drug": "warfarin_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_0",
+      "class_name": "anticoagulant",
+      "requires_taper": false
+    },
+    {
+      "drug": "benzodiazepine_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_1",
+      "class_name": "sedative",
+      "requires_taper": true
+    },
+    {
+      "drug": "metformin_like",
+      "dose_bucket": "HIGH",
+      "indication": "indication_2",
+      "class_name": "glucose_lowering",
+      "requires_taper": false
+    },
+    {
+      "drug": "beta_blocker_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_3",
+      "class_name": "antihypertensive",
+      "requires_taper": false
+    },
+    {
+      "drug": "ace_inhibitor_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_4",
+      "class_name": "antihypertensive",
+      "requires_taper": false
+    }
+  ],
+  "labs": {
+    "egfr": 62.0,
+    "ast": 99.0,
+    "alt": 25.6,
+    "inr": 3.98,
+    "glucose": 83.5
+  },
+  "vitals": {
+    "sbp": 136.0,
+    "dbp": 69.0,
+    "hr": 75.0,
+    "egfr_trend": -6.43,
+    "inr_trend": -0.13,
+    "glucose_trend": 20.49
+  },
+  "specialist_conflicts": [],
+  "prior_ade_history": [],
+  "frailty_score": 0.63,
+  "adherence_estimate": 0.82,
+  "latent_confounders": {
+    "metabolism_variability": 0.68,
+    "social_support_risk": 0.816,
+    "polyprovider_fragmentation": 0.188
+  },
+  "monitoring_gaps": [
+    "missing_followup_bp"
+  ]
+}

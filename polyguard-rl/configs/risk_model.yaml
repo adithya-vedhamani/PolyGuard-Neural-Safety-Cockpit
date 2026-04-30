@@ -1,0 +1,4 @@
+risk_model:
+  model_type: gradient_boosting
+  random_state: 42
+  n_estimators: 100

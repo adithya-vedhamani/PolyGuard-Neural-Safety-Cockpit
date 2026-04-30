@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "status": "running",
+  "checked_on": "2026-04-26",
+  "repo_id": "TheJackBright/polyguard-openenv",
+  "space_url": "https://huggingface.co/spaces/TheJackBright/polyguard-openenv",
+  "runtime_url": "https://thejackbright-polyguard-openenv.hf.space",
+  "space_sha": "877add7878fbdf2011ed3d5d378cdca5fe7bac4b",
+  "space_private": false,
+  "runtime": {
+    "stage": "RUNNING",
+    "hardware": {
+      "current": "cpu-basic",
+      "requested": "cpu-basic"
+    },
+    "replicas": {
+      "current": 1,
+      "requested": 1
+    },
+    "domain": "thejackbright-polyguard-openenv.hf.space"
+  },
+  "openenv_validation": {
+    "command": "uv run openenv validate --url https://thejackbright-polyguard-openenv.hf.space",
+    "passed": true,
+    "passed_count": 6,
+    "total_count": 6,
+    "failed_criteria": []
+  }
+}

@@ -1,0 +1,5 @@
+agents:
+  coordination_mode: replan_on_veto
+  max_candidates: 10
+  min_candidates: 3
+  debate_rounds: 1

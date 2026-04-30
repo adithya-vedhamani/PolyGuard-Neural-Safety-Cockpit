@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "backend": "fallback_sklearn",
+  "examples_used": 51,
+  "train_accuracy": 0.5098,
+  "artifact_path": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/checkpoints/sft_policy_fallback.json",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "trl_runtime_error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+}

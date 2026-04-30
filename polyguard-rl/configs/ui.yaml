@@ -1,0 +1,4 @@
+ui:
+  theme: clinical_workbench
+  accent_color: "#1e8e5a"
+  dense_layout: true

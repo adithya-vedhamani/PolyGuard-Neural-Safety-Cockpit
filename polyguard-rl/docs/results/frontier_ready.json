@@ -1,0 +1,8 @@
+{
+  "frontier_models": [
+    "qwen2.5:7b-instruct",
+    "qwen2.5:14b-instruct"
+  ],
+  "deployment_mode": "hf_or_vllm_ready",
+  "notes": "Baseline complete; ready for larger model sweep."
+}

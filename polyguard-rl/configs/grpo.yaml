@@ -1,0 +1,11 @@
+grpo:
+  episodes: 40
+  max_steps_per_episode: 10
+  gamma: 0.98
+  temperature: 0.7
+  policy_stacks:
+    - bandit-only
+    - llm-only
+    - llm+bandit
+  start_difficulty: easy
+  end_difficulty: hard

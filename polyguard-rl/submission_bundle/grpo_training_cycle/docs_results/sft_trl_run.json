@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "backend": "trl_transformers",
+  "examples_used": 2000,
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "unsloth_available": false,
+  "train_runtime": 4.9339,
+  "train_loss": 1.747441476583481,
+  "artifact_path": "/app/checkpoints/sft_adapter"
+}

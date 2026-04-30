@@ -1,0 +1,10 @@
+paths:
+  data_root: data
+  raw: data/raw
+  processed: data/processed
+  synthetic: data/synthetic
+  scenarios: data/scenarios
+  retrieval_index: data/retrieval_index
+  outputs: outputs
+  checkpoints: checkpoints
+  logs: outputs/logs

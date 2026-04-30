@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "requirements": {
+    "loss_curves": true,
+    "training_curves": true,
+    "sft_vs_grpo_comparison": true,
+    "qwen_model_comparison": true,
+    "without_bandit_vs_with_bandit": true,
+    "reward_function_charts": true,
+    "action_traces": true,
+    "basic_llm_vs_full_pipeline": true,
+    "anti_hacking_overfit": true,
+    "manifests": true
+  },
+  "pending_artifacts": [
+    "Qwen 0.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 0.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 0.5B grpo_training: not_seen_in_status",
+    "Qwen 0.5B policy_ablation: not_seen_in_status",
+    "Qwen 0.5B postsave_inference_grpo.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 1.5B grpo_training: not_seen_in_status",
+    "Qwen 1.5B policy_ablation: not_seen_in_status",
+    "Qwen 1.5B postsave_inference_grpo.json: pending_artifact_upload"
+  ]
+}

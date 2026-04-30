@@ -1,0 +1,203 @@
+{
+  "status": "ok",
+  "generated_at_unix": 1777182606.439865,
+  "models": [
+    {
+      "run_id": "qwen-qwen2-5-0-5b-instruct",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "label": "Qwen 0.5B",
+      "statuses": {
+        "sft_training": "artifact_available",
+        "sft_postsave_inference": "artifact_available",
+        "grpo_training": "not_seen_in_status",
+        "grpo_postsave_inference": "not_seen_in_status",
+        "policy_ablation": "not_seen_in_status"
+      },
+      "metrics": {
+        "sft_train_loss": 0.19233327957964502,
+        "sft_train_runtime": 234.6302,
+        "sft_examples_used": 2000,
+        "sft_history_steps": 2001,
+        "sft_first_loss": 3.0856,
+        "sft_last_loss": 0.0626,
+        "sft_best_loss": 0.0057,
+        "sft_last_token_accuracy": 0.9717137813568115,
+        "sft_valid_rate": 1.0,
+        "sft_avg_env_reward": 0.726,
+        "sft_avg_latency_seconds": 1.839,
+        "grpo_avg_reward": null,
+        "grpo_history_steps": 0,
+        "grpo_valid_rate": null,
+        "grpo_avg_env_reward": null,
+        "grpo_avg_latency_seconds": null
+      },
+      "files": {
+        "run_metadata.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-0-5b-instruct/run_metadata.json",
+        "sft_trl_run.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-0-5b-instruct/sft_trl_run.json",
+        "sft_history.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-0-5b-instruct/sft_history.json",
+        "postsave_inference_sft.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-0-5b-instruct/postsave_inference_sft.json",
+        "grpo_trl_run.json": "",
+        "grpo_history.json": "",
+        "grpo_reward_components.jsonl": "",
+        "postsave_inference_grpo.json": "",
+        "grpo_ablation_report.json": "",
+        "error.json": ""
+      }
+    },
+    {
+      "run_id": "qwen-qwen2-5-1-5b-instruct",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "label": "Qwen 1.5B",
+      "statuses": {
+        "sft_training": "artifact_available",
+        "sft_postsave_inference": "artifact_available",
+        "grpo_training": "not_seen_in_status",
+        "grpo_postsave_inference": "not_seen_in_status",
+        "policy_ablation": "not_seen_in_status"
+      },
+      "metrics": {
+        "sft_train_loss": 0.11515871361242898,
+        "sft_train_runtime": 483.7085,
+        "sft_examples_used": 2000,
+        "sft_history_steps": 4001,
+        "sft_first_loss": 2.9686,
+        "sft_last_loss": 0.0681,
+        "sft_best_loss": 0.0009,
+        "sft_last_token_accuracy": 0.9726027250289917,
+        "sft_valid_rate": 1.0,
+        "sft_avg_env_reward": 0.726,
+        "sft_avg_latency_seconds": 2.158,
+        "grpo_avg_reward": null,
+        "grpo_history_steps": 0,
+        "grpo_valid_rate": null,
+        "grpo_avg_env_reward": null,
+        "grpo_avg_latency_seconds": null
+      },
+      "files": {
+        "run_metadata.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-1-5b-instruct/run_metadata.json",
+        "sft_trl_run.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-1-5b-instruct/sft_trl_run.json",
+        "sft_history.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-1-5b-instruct/sft_history.json",
+        "postsave_inference_sft.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-1-5b-instruct/postsave_inference_sft.json",
+        "grpo_trl_run.json": "",
+        "grpo_history.json": "",
+        "grpo_reward_components.jsonl": "",
+        "postsave_inference_grpo.json": "",
+        "grpo_ablation_report.json": "",
+        "error.json": ""
+      }
+    },
+    {
+      "run_id": "qwen-qwen2-5-3b-instruct",
+      "model_id": "Qwen/Qwen2.5-3B-Instruct",
+      "label": "Qwen 3B",
+      "statuses": {
+        "sft_training": "artifact_available",
+        "sft_postsave_inference": "artifact_available",
+        "grpo_training": "not_seen_in_status",
+        "grpo_postsave_inference": "not_seen_in_status",
+        "policy_ablation": "not_seen_in_status"
+      },
+      "metrics": {
+        "sft_train_loss": 0.15688225453009363,
+        "sft_train_runtime": 715.2908,
+        "sft_examples_used": 2000,
+        "sft_history_steps": 2001,
+        "sft_first_loss": 3.5687,
+        "sft_last_loss": 0.054,
+        "sft_best_loss": 0.0022,
+        "sft_last_token_accuracy": 0.9750415682792664,
+        "sft_valid_rate": 1.0,
+        "sft_avg_env_reward": 0.762,
+        "sft_avg_latency_seconds": 2.748,
+        "grpo_avg_reward": null,
+        "grpo_history_steps": 0,
+        "grpo_valid_rate": null,
+        "grpo_avg_env_reward": null,
+        "grpo_avg_latency_seconds": null
+      },
+      "files": {
+        "run_metadata.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-3b-instruct/run_metadata.json",
+        "sft_trl_run.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-3b-instruct/sft_trl_run.json",
+        "sft_history.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-3b-instruct/sft_history.json",
+        "postsave_inference_sft.json": "outputs/reports/submission_evidence/qwen_0_5b_1_5b_3b/runs/qwen-qwen2-5-3b-instruct/postsave_inference_sft.json",
+        "grpo_trl_run.json": "",
+        "grpo_history.json": "",
+        "grpo_reward_components.jsonl": "",
+        "postsave_inference_grpo.json": "",
+        "grpo_ablation_report.json": "",
+        "error.json": ""
+      }
+    }
+  ],
+  "artifact_repo": {
+    "repo_id": "TheJackBright/polyguard-openenv-training-full-artifacts",
+    "status": "skipped_local_only",
+    "files": [],
+    "error": ""
+  },
+  "remote_snapshot_used": "",
+  "training_space_status": {
+    "status": "running",
+    "source": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/outputs/reports/hf_training_status.json",
+    "completed_run_ids": []
+  },
+  "stage_records": [
+    {
+      "run_id": "qwen-qwen2-5-3b-instruct",
+      "model_id": "Qwen/Qwen2.5-3B-Instruct",
+      "label": "Qwen 3B",
+      "stage": "sft_training",
+      "returncode": 0,
+      "elapsed_seconds": 737.28,
+      "completed": true
+    }
+  ],
+  "charts": {
+    "qwen_0_5b_sft_training_loss": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_sft_training_loss.png",
+    "qwen_0_5b_sft_token_accuracy": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_sft_token_accuracy.png",
+    "qwen_0_5b_sft_learning_rate": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_sft_learning_rate.png",
+    "qwen_1_5b_sft_training_loss": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_1_5b_sft_training_loss.png",
+    "qwen_1_5b_sft_token_accuracy": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_1_5b_sft_token_accuracy.png",
+    "qwen_1_5b_sft_learning_rate": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_1_5b_sft_learning_rate.png",
+    "qwen-qwen2-5-3b-instruct_sft_training_loss": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen-qwen2-5-3b-instruct_sft_training_loss.png",
+    "qwen-qwen2-5-3b-instruct_sft_token_accuracy": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen-qwen2-5-3b-instruct_sft_token_accuracy.png",
+    "qwen-qwen2-5-3b-instruct_sft_learning_rate": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen-qwen2-5-3b-instruct_sft_learning_rate.png",
+    "qwen_0_5b_vs_1_5b_sft_loss_comparison": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_vs_1_5b_sft_loss_comparison.png",
+    "qwen_0_5b_vs_1_5b_sft_token_accuracy_comparison": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_vs_1_5b_sft_token_accuracy_comparison.png",
+    "qwen_0_5b_1_5b_final_sft_train_loss": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_1_5b_final_sft_train_loss.png",
+    "qwen_0_5b_1_5b_postsave_reward": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_1_5b_postsave_reward.png",
+    "qwen_0_5b_1_5b_postsave_latency": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_1_5b_postsave_latency.png",
+    "qwen_0_5b_1_5b_sft_runtime": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_1_5b_sft_runtime.png",
+    "qwen_0_5b_1_5b_remote_completed_stage_durations": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/qwen_0_5b_1_5b_remote_completed_stage_durations.png",
+    "policy_ablation_avg_reward": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/policy_ablation_avg_reward.png",
+    "policy_ablation_legality": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/policy_ablation_legality.png",
+    "policy_ablation_exploit_detection": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/policy_ablation_exploit_detection.png",
+    "reward_component_bars": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/reward_component_bars.png",
+    "primary_reward_channel_bars": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/primary_reward_channel_bars.png",
+    "basic_llm_vs_full_pipeline_reward": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/basic_llm_vs_full_pipeline_reward.png",
+    "basic_llm_vs_full_pipeline_legality": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/basic_llm_vs_full_pipeline_legality.png",
+    "basic_llm_vs_full_pipeline_latency": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/basic_llm_vs_full_pipeline_latency.png",
+    "basic_llm_vs_full_pipeline_reward_delta_by_seed": "outputs/plots/submission_evidence/qwen_0_5b_1_5b_3b/basic_llm_vs_full_pipeline_reward_delta_by_seed.png"
+  },
+  "pending_artifacts": [
+    "Qwen 0.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 0.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 0.5B grpo_training: not_seen_in_status",
+    "Qwen 0.5B policy_ablation: not_seen_in_status",
+    "Qwen 0.5B postsave_inference_grpo.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 1.5B grpo_training: not_seen_in_status",
+    "Qwen 1.5B policy_ablation: not_seen_in_status",
+    "Qwen 1.5B postsave_inference_grpo.json: pending_artifact_upload",
+    "Qwen 3B grpo_history.json: pending_artifact_upload",
+    "Qwen 3B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 3B grpo_training: not_seen_in_status",
+    "Qwen 3B policy_ablation: not_seen_in_status",
+    "Qwen 3B postsave_inference_grpo.json: pending_artifact_upload"
+  ],
+  "reward_validation_errors": [],
+  "primary_judge": "PolyGuard verifier/reward system",
+  "bundle_zip": "submission_bundle/qwen_0_5b_1_5b_3b_evidence.zip",
+  "mirrored_file_count": 66
+}

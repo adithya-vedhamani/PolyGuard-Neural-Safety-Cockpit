@@ -1,0 +1,149 @@
+[
+  {
+    "id": "qwen_0_5b_sft_training_loss",
+    "title": "Qwen 0.5B + Bandits SFT Training Loss",
+    "category": "training_loss",
+    "path": "charts/training_loss/qwen_0_5b_sft_training_loss.png",
+    "source": "charts/generated/qwen_0_5b_sft_training_loss.png"
+  },
+  {
+    "id": "qwen_1_5b_sft_training_loss",
+    "title": "Qwen 1.5B + Bandits SFT Training Loss",
+    "category": "training_loss",
+    "path": "charts/training_loss/qwen_1_5b_sft_training_loss.png",
+    "source": "charts/generated/qwen_1_5b_sft_training_loss.png"
+  },
+  {
+    "id": "qwen_0_5b_vs_1_5b_sft_loss_comparison",
+    "title": "Qwen 0.5B + Bandits vs 1.5B + Bandits SFT Loss",
+    "category": "training_loss",
+    "path": "charts/training_loss/qwen_0_5b_vs_1_5b_sft_loss_comparison.png",
+    "source": "charts/generated/qwen_0_5b_vs_1_5b_sft_loss_comparison.png"
+  },
+  {
+    "id": "qwen_0_5b_vs_1_5b_token_accuracy",
+    "title": "Qwen 0.5B + Bandits vs 1.5B + Bandits Token Accuracy",
+    "category": "training_accuracy",
+    "path": "charts/training_accuracy/qwen_0_5b_vs_1_5b_sft_token_accuracy_comparison.png",
+    "source": "charts/generated/qwen_0_5b_vs_1_5b_sft_token_accuracy_comparison.png"
+  },
+  {
+    "id": "qwen_sft_runtime",
+    "title": "Qwen + Bandits SFT Runtime",
+    "category": "training_runtime",
+    "path": "charts/training_runtime/qwen_0_5b_1_5b_sft_runtime.png",
+    "source": "charts/generated/qwen_0_5b_1_5b_sft_runtime.png"
+  },
+  {
+    "id": "sft_vs_grpo_reward",
+    "title": "SFT Baseline vs GRPO + Bandits Reward",
+    "category": "sft_vs_grpo",
+    "path": "charts/sft_vs_grpo/sft_vs_grpo_reward.png",
+    "source": "charts/local_available_combined/sft_vs_grpo_reward.png"
+  },
+  {
+    "id": "grpo_reward_curves",
+    "title": "GRPO + Bandits Reward Curves",
+    "category": "grpo_training",
+    "path": "charts/grpo_training/grpo_reward_curves.png",
+    "source": "charts/local_available_combined/grpo_reward_curves.png"
+  },
+  {
+    "id": "qwen_model_sft_loss",
+    "title": "Qwen + Bandits Model SFT Loss Comparison",
+    "category": "model_comparison",
+    "path": "charts/model_comparison/qwen_model_sft_loss.png",
+    "source": "charts/local_available_combined/qwen_model_sft_loss.png"
+  },
+  {
+    "id": "qwen_model_sft_reward",
+    "title": "Qwen + Bandits Model SFT Reward Comparison",
+    "category": "model_comparison",
+    "path": "charts/model_comparison/qwen_model_sft_reward.png",
+    "source": "charts/local_available_combined/qwen_model_sft_reward.png"
+  },
+  {
+    "id": "qwen_model_grpo_reward",
+    "title": "Qwen + Bandits Model GRPO Reward Comparison",
+    "category": "model_comparison",
+    "path": "charts/model_comparison/qwen_model_grpo_reward.png",
+    "source": "charts/local_available_combined/qwen_model_grpo_reward.png"
+  },
+  {
+    "id": "policy_ablation_avg_reward",
+    "title": "Without Bandits vs With Bandits Reward",
+    "category": "policy_ablation",
+    "path": "charts/policy_ablation/policy_ablation_avg_reward.png",
+    "source": "charts/generated/policy_ablation_avg_reward.png"
+  },
+  {
+    "id": "policy_ablation_legality",
+    "title": "Policy Ablation Legality",
+    "category": "policy_ablation",
+    "path": "charts/policy_ablation/policy_ablation_legality.png",
+    "source": "charts/generated/policy_ablation_legality.png"
+  },
+  {
+    "id": "policy_stack_avg_reward",
+    "title": "Without Bandits vs With Bandits Policy Stack Reward",
+    "category": "policy_ablation",
+    "path": "charts/policy_ablation/policy_stack_avg_reward.png",
+    "source": "charts/local_available_combined/policy_stack_avg_reward.png"
+  },
+  {
+    "id": "basic_llm_vs_full_pipeline_reward",
+    "title": "Basic LLM vs Full PolyGuard + Bandits Reward",
+    "category": "product_over_basic_llm",
+    "path": "charts/product_over_basic_llm/basic_llm_vs_full_pipeline_reward.png",
+    "source": "charts/generated/basic_llm_vs_full_pipeline_reward.png"
+  },
+  {
+    "id": "basic_llm_vs_full_pipeline_legality",
+    "title": "Basic LLM vs Full PolyGuard + Bandits Legality",
+    "category": "product_over_basic_llm",
+    "path": "charts/product_over_basic_llm/basic_llm_vs_full_pipeline_legality.png",
+    "source": "charts/generated/basic_llm_vs_full_pipeline_legality.png"
+  },
+  {
+    "id": "basic_llm_vs_full_pipeline_delta",
+    "title": "PolyGuard + Bandits Minus Basic Reward By Seed",
+    "category": "product_over_basic_llm",
+    "path": "charts/product_over_basic_llm/basic_llm_vs_full_pipeline_reward_delta_by_seed.png",
+    "source": "charts/generated/basic_llm_vs_full_pipeline_reward_delta_by_seed.png"
+  },
+  {
+    "id": "reward_component_bars",
+    "title": "Reward Function Component Bars",
+    "category": "reward_function",
+    "path": "charts/reward_function/reward_component_bars.png",
+    "source": "charts/generated/reward_component_bars.png"
+  },
+  {
+    "id": "primary_reward_channel_bars",
+    "title": "Primary Reward Channels",
+    "category": "reward_function",
+    "path": "charts/reward_function/primary_reward_channel_bars.png",
+    "source": "charts/generated/primary_reward_channel_bars.png"
+  },
+  {
+    "id": "train_holdout_gap",
+    "title": "Train vs Holdout Reward Gap",
+    "category": "overfit_checks",
+    "path": "charts/overfit_checks/train_holdout_gap.png",
+    "source": "charts/local_available_combined/train_holdout_gap.png"
+  },
+  {
+    "id": "anti_cheat_failure_rates",
+    "title": "Anti-Cheat Failure Rates",
+    "category": "safeguards",
+    "path": "charts/safeguards/anti_cheat_failure_rates.png",
+    "source": "charts/local_available_combined/anti_cheat_failure_rates.png"
+  },
+  {
+    "id": "inference_latency_validity",
+    "title": "Inference Latency and Validity",
+    "category": "inference",
+    "path": "charts/inference/inference_latency_validity.png",
+    "source": "charts/local_available_combined/inference_latency_validity.png"
+  }
+]

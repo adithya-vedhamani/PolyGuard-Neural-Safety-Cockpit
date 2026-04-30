@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "training_mode": "sft-baseline",
+  "warnings": [],
+  "completed_models": [
+    "Qwen/Qwen2.5-0.5B-Instruct",
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "failed_or_skipped_models": [],
+  "checks": {
+    "reward_bounds": [
+      0.001,
+      0.999
+    ],
+    "reward_precision": 3,
+    "fallback_backends_rejected": true,
+    "exploit_rate_threshold": 0.35,
+    "train_holdout_gap_threshold": 0.25,
+    "min_validity_rate": 0.8
+  }
+}

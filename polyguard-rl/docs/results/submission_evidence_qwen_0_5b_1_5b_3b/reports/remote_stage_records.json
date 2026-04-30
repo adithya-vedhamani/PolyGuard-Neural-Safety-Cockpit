@@ -1,0 +1,11 @@
+[
+  {
+    "run_id": "qwen-qwen2-5-3b-instruct",
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "label": "Qwen 3B",
+    "stage": "sft_training",
+    "returncode": 0,
+    "elapsed_seconds": 737.28,
+    "completed": true
+  }
+]

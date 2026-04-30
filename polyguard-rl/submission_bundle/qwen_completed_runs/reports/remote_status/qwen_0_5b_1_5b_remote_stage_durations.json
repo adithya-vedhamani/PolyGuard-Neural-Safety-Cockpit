@@ -1,0 +1,74 @@
+[
+  {
+    "model": "Qwen 0.5B",
+    "stage": "SFT",
+    "elapsed_seconds": 257.387,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 0.5B",
+    "stage": "GRPO",
+    "elapsed_seconds": 4230.645,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 0.5B",
+    "stage": "Other",
+    "elapsed_seconds": 7.303,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 0.5B",
+    "stage": "SFT inference",
+    "elapsed_seconds": 15.201,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 0.5B",
+    "stage": "GRPO inference",
+    "elapsed_seconds": 18.461,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 0.5B",
+    "stage": "Ablation",
+    "elapsed_seconds": 3.989,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 1.5B",
+    "stage": "SFT",
+    "elapsed_seconds": 454.278,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 1.5B",
+    "stage": "GRPO",
+    "elapsed_seconds": 5118.654,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 1.5B",
+    "stage": "Other",
+    "elapsed_seconds": 10.6,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 1.5B",
+    "stage": "SFT inference",
+    "elapsed_seconds": 17.128,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 1.5B",
+    "stage": "GRPO inference",
+    "elapsed_seconds": 21.528,
+    "returncode": 0
+  },
+  {
+    "model": "Qwen 1.5B",
+    "stage": "Ablation",
+    "elapsed_seconds": 4.001,
+    "returncode": 0
+  }
+]

@@ -1,0 +1,20 @@
+rewards:
+  weights:
+    format_compliance_score: 0.08
+    candidate_alignment_score: 0.08
+    legality_score: 0.12
+    safety_delta_score: 0.15
+    burden_improvement_score: 0.08
+    disease_stability_score: 0.1
+    dosing_quality_score: 0.08
+    abstention_quality_score: 0.06
+    efficiency_score: 0.06
+    process_fidelity_score: 0.06
+    explanation_grounding_score: 0.03
+    anti_cheat_score: 0.06
+    uncertainty_calibration_score: 0.04
+  primary_channel_weights:
+    safety_legality: 0.35
+    clinical_improvement: 0.3
+    dosing_quality: 0.2
+    process_integrity: 0.15

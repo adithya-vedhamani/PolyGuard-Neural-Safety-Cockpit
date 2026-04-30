@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "generated_at_utc": "2026-04-26T05:08:41.819955+00:00",
+  "space_id": "TheJackBright/polyguard-openenv-training-full",
+  "artifact_repo_id": "TheJackBright/polyguard-openenv-training-full-artifacts",
+  "runtime": "SpaceRuntime(stage='PAUSED', hardware=None, requested_hardware='cpu-basic', sleep_time=172800, storage=None, raw={'stage': 'PAUSED', 'hardware': {'current': None, 'requested': 'cpu-basic'}, 'gcTimeout': 172800, 'replicas': {'requested': 1}, 'devMode': False, 'domains': [{'domain': 'thejackbright-polyguard-openenv-training-full.hf.space', 'stage': 'READY'}]})",
+  "runtime_error": "",
+  "artifact_error": "",
+  "artifact_file_count": 83,
+  "has_usable_active_bundle": true,
+  "has_full_sweep_artifacts": false,
+  "run_statuses": {
+    "qwen-qwen2-5-0-5b-instruct": {
+      "sft_training": "artifact_available",
+      "grpo_training": "remote_completed_pending_artifact_upload",
+      "sft_postsave_inference": "artifact_available",
+      "grpo_postsave_inference": "remote_completed_pending_artifact_upload",
+      "policy_ablation": "remote_completed_pending_artifact_upload",
+      "artifact_files": []
+    },
+    "qwen-qwen2-5-1-5b-instruct": {
+      "sft_training": "artifact_available",
+      "grpo_training": "remote_completed_pending_artifact_upload",
+      "sft_postsave_inference": "artifact_available",
+      "grpo_postsave_inference": "remote_completed_pending_artifact_upload",
+      "policy_ablation": "remote_completed_pending_artifact_upload",
+      "artifact_files": []
+    },
+    "qwen-qwen2-5-3b-instruct": {
+      "sft_training": "artifact_available",
+      "grpo_training": "not_seen_in_status",
+      "sft_postsave_inference": "artifact_available",
+      "grpo_postsave_inference": "not_seen_in_status",
+      "policy_ablation": "not_seen_in_status",
+      "artifact_files": []
+    }
+  },
+  "interpretation": "The Space is not actively training if runtime contains stage='PAUSED'. Completed stage records are taken from live evidence snapshots when available; missing per-run artifact files mean the full sweep checkpoints/reports are not yet downloadable."
+}

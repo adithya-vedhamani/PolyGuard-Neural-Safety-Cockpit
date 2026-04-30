@@ -1,0 +1,8 @@
+sft:
+  model_id: Qwen/Qwen2.5-1.5B-Instruct
+  use_unsloth: true
+  epochs: 1
+  batch_size: 2
+  max_seq_len: 1024
+  learning_rate: 2.0e-5
+  max_steps: 30

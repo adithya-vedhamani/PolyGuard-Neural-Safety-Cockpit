@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "backend": "trl_transformers",
+  "examples_used": 2000,
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "unsloth_available": false,
+  "train_runtime": 483.7085,
+  "train_loss": 0.11515871361242898,
+  "train_metrics": {
+    "train_runtime": 483.7085,
+    "train_samples_per_second": 8.269,
+    "train_steps_per_second": 8.269,
+    "total_flos": 1.0823562289152e+16,
+    "train_loss": 0.11515871361242898
+  },
+  "history_path": "/app/checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/sft_history.json",
+  "artifact_path": "/app/checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/sft_adapter"
+}

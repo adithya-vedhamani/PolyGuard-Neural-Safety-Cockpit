@@ -1,0 +1,9 @@
+{
+  "training_mode": "sft-baseline",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_index": 1,
+  "sft_epochs": 2,
+  "sft_max_steps": 0,
+  "sft_batch_size": 1,
+  "sft_learning_rate": 2e-05
+}

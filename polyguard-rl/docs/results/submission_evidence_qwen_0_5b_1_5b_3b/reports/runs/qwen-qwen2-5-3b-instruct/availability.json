@@ -1,0 +1,27 @@
+{
+  "statuses": {
+    "sft_training": "artifact_available",
+    "sft_postsave_inference": "artifact_available",
+    "grpo_training": "artifact_available",
+    "grpo_postsave_inference": "artifact_available",
+    "policy_ablation": "artifact_available"
+  },
+  "metrics": {
+    "sft_train_loss": 0.15688225453009363,
+    "sft_train_runtime": 715.2908,
+    "sft_examples_used": 2000,
+    "sft_history_steps": 2001,
+    "sft_first_loss": 3.5687,
+    "sft_last_loss": 0.054,
+    "sft_best_loss": 0.0022,
+    "sft_last_token_accuracy": 0.9750415682792664,
+    "sft_valid_rate": 1.0,
+    "sft_avg_env_reward": 0.781,
+    "sft_avg_latency_seconds": 2.863,
+    "grpo_avg_reward": 0.767,
+    "grpo_history_steps": 2001,
+    "grpo_valid_rate": 1.0,
+    "grpo_avg_env_reward": 0.726,
+    "grpo_avg_latency_seconds": 3.681
+  }
+}

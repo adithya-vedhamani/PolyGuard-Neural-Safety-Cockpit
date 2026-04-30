@@ -1,0 +1,8 @@
+curriculum:
+  stages:
+    - difficulty: easy
+      episodes: 20
+    - difficulty: medium
+      episodes: 20
+    - difficulty: hard
+      episodes: 20

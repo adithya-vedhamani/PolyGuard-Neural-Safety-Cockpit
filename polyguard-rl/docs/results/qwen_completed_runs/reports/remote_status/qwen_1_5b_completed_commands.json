@@ -1,0 +1,126 @@
+[
+  {
+    "args": [
+      "python",
+      "scripts/train_sft_trl.py",
+      "--model-id",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--dataset-path",
+      "data/processed/training_corpus_sft.json",
+      "--output-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct",
+      "--report-path",
+      "outputs/reports/sweeps/qwen-qwen2-5-1-5b-instruct/sft_trl_run.json",
+      "--epochs",
+      "2",
+      "--max-steps",
+      "0",
+      "--batch-size",
+      "2",
+      "--max-seq-len",
+      "512",
+      "--learning-rate",
+      "2e-05",
+      "--use-unsloth"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 454.278
+  },
+  {
+    "args": [
+      "python",
+      "scripts/train_grpo_trl.py",
+      "--model-id",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--prompts-path",
+      "data/processed/training_corpus_grpo_prompts.jsonl",
+      "--output-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct",
+      "--report-path",
+      "outputs/reports/sweeps/qwen-qwen2-5-1-5b-instruct/grpo_trl_run.json",
+      "--max-prompts",
+      "0",
+      "--max-steps",
+      "0",
+      "--epochs",
+      "1.0",
+      "--batch-size",
+      "2",
+      "--grad-accum",
+      "1",
+      "--num-generations",
+      "2",
+      "--max-prompt-length",
+      "384",
+      "--max-completion-length",
+      "64",
+      "--learning-rate",
+      "1e-06",
+      "--use-unsloth"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 5118.654
+  },
+  {
+    "args": [
+      "python",
+      "scripts/merge_adapters_safe.py",
+      "--adapter-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/sft_adapter",
+      "--output-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/merged"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 10.6
+  },
+  {
+    "args": [
+      "python",
+      "scripts/test_inference_postsave.py",
+      "--samples",
+      "5",
+      "--base-model",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--merged-model",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/merged",
+      "--adapter-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/sft_adapter",
+      "--output",
+      "outputs/reports/sweeps/qwen-qwen2-5-1-5b-instruct/postsave_inference_sft.json"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.128
+  },
+  {
+    "args": [
+      "python",
+      "scripts/test_inference_postsave.py",
+      "--samples",
+      "5",
+      "--base-model",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--merged-model",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/missing_merged_grpo",
+      "--adapter-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct/grpo_adapter",
+      "--output",
+      "outputs/reports/sweeps/qwen-qwen2-5-1-5b-instruct/postsave_inference_grpo.json"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 21.528
+  },
+  {
+    "args": [
+      "python",
+      "scripts/evaluate_policy_ablations.py",
+      "--episodes",
+      "8",
+      "--checkpoint-dir",
+      "checkpoints/sweeps/qwen-qwen2-5-1-5b-instruct",
+      "--output",
+      "outputs/reports/sweeps/qwen-qwen2-5-1-5b-instruct/grpo_ablation_report.json"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 4.001
+  }
+]

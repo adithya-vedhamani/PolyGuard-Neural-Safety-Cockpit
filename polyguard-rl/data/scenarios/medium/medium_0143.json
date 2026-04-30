@@ -1,0 +1,98 @@
+{
+  "patient_id": "medium_0143",
+  "age": 89,
+  "sex": "F",
+  "comorbidities": [
+    "fall_risk",
+    "depression",
+    "dm2"
+  ],
+  "medications": [
+    {
+      "drug": "benzodiazepine_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_0",
+      "class_name": "sedative",
+      "requires_taper": true
+    },
+    {
+      "drug": "metformin_like",
+      "dose_bucket": "LOW",
+      "indication": "indication_1",
+      "class_name": "glucose_lowering",
+      "requires_taper": false
+    },
+    {
+      "drug": "ppi_like",
+      "dose_bucket": "LOW",
+      "indication": "indication_2",
+      "class_name": "gastro",
+      "requires_taper": false
+    },
+    {
+      "drug": "ssri_like",
+      "dose_bucket": "HIGH",
+      "indication": "indication_3",
+      "class_name": "antidepressant",
+      "requires_taper": false
+    },
+    {
+      "drug": "ace_inhibitor_like",
+      "dose_bucket": "LOW",
+      "indication": "indication_4",
+      "class_name": "antihypertensive",
+      "requires_taper": false
+    },
+    {
+      "drug": "statin_like",
+      "dose_bucket": "HIGH",
+      "indication": "indication_5",
+      "class_name": "lipid_lowering",
+      "requires_taper": false
+    },
+    {
+      "drug": "nsaid_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_6",
+      "class_name": "analgesic",
+      "requires_taper": false
+    },
+    {
+      "drug": "opioid_like",
+      "dose_bucket": "MEDIUM",
+      "indication": "indication_7",
+      "class_name": "analgesic",
+      "requires_taper": true
+    }
+  ],
+  "labs": {
+    "egfr": 76.5,
+    "ast": 51.9,
+    "alt": 68.1,
+    "inr": 1.79,
+    "glucose": 217.2
+  },
+  "vitals": {
+    "sbp": 171.0,
+    "dbp": 84.0,
+    "hr": 94.0,
+    "egfr_trend": 0.91,
+    "inr_trend": -0.34,
+    "glucose_trend": 36.55
+  },
+  "specialist_conflicts": [
+    "duplicate_analgesic_strategy",
+    "cardio_vs_pain_med_conflict"
+  ],
+  "prior_ade_history": [],
+  "frailty_score": 0.25,
+  "adherence_estimate": 0.82,
+  "latent_confounders": {
+    "metabolism_variability": 0.746,
+    "social_support_risk": 0.476,
+    "polyprovider_fragmentation": 0.4
+  },
+  "monitoring_gaps": [
+    "missing_followup_bp"
+  ]
+}

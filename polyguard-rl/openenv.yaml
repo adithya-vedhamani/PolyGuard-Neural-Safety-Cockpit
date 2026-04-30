@@ -1,0 +1,7 @@
+spec_version: 1
+name: polyguard-openenv
+description: Polypharmacy-safe RL environment for medication optimization, substitution, deprescribing, and dosing.
+type: space
+runtime: fastapi
+app: app.env.fastapi_app:app
+port: 8100

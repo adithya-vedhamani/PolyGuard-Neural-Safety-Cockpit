@@ -1,0 +1,12 @@
+data:
+  offline_first: true
+  allow_web_fetch: false
+  allow_domains:
+    - dailymed.nlm.nih.gov
+    - open.fda.gov
+    - who.int
+  cache_ttl_hours: 168
+  scenario_counts:
+    easy: 100
+    medium: 200
+    hard: 200

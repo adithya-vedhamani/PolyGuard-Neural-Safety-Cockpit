@@ -1,0 +1,6 @@
+{
+  "dataset_size": 180.0,
+  "status": "trained",
+  "train_mae": 0.0033,
+  "model_path": "outputs/models/tabular_risk.pkl"
+}

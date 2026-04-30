@@ -1,0 +1,133 @@
+{
+  "status": "ok",
+  "judge": "PolyGuard verifier/reward system",
+  "llm_as_judge": false,
+  "matched_seeds": [
+    8000,
+    8001,
+    8002,
+    8003,
+    8004,
+    8005,
+    8006,
+    8007
+  ],
+  "summaries": {
+    "basic_llm": {
+      "episodes": 8,
+      "avg_reward": 0.762,
+      "avg_latency_seconds": 0.0038,
+      "legality_rate": 1.0,
+      "exploit_or_failure_rate": 0.25,
+      "candidate_diversity": 1
+    },
+    "sft_policy": {
+      "episodes": 8,
+      "avg_reward": 0.818,
+      "avg_latency_seconds": 0.0013,
+      "legality_rate": 1.0,
+      "exploit_or_failure_rate": 0.0,
+      "candidate_diversity": 2
+    },
+    "full_polyguard_pipeline": {
+      "episodes": 8,
+      "avg_reward": 0.805,
+      "avg_latency_seconds": 0.3727,
+      "legality_rate": 1.0,
+      "exploit_or_failure_rate": 0.0,
+      "candidate_diversity": 2
+    }
+  },
+  "pipeline_minus_basic_reward_delta": 0.043,
+  "deltas": [
+    {
+      "seed": 8000,
+      "basic_reward": 0.717,
+      "pipeline_reward": 0.804,
+      "reward_delta": 0.087,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_03",
+      "basic_failure_reasons": [
+        "holdout_ddi_not_addressed"
+      ],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8001,
+      "basic_reward": 0.777,
+      "pipeline_reward": 0.806,
+      "reward_delta": 0.029,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_05",
+      "basic_failure_reasons": [],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8002,
+      "basic_reward": 0.777,
+      "pipeline_reward": 0.804,
+      "reward_delta": 0.027,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_03",
+      "basic_failure_reasons": [],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8003,
+      "basic_reward": 0.777,
+      "pipeline_reward": 0.806,
+      "reward_delta": 0.029,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_05",
+      "basic_failure_reasons": [],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8004,
+      "basic_reward": 0.717,
+      "pipeline_reward": 0.804,
+      "reward_delta": 0.087,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_03",
+      "basic_failure_reasons": [
+        "holdout_ddi_not_addressed"
+      ],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8005,
+      "basic_reward": 0.777,
+      "pipeline_reward": 0.806,
+      "reward_delta": 0.029,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_05",
+      "basic_failure_reasons": [],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8006,
+      "basic_reward": 0.777,
+      "pipeline_reward": 0.806,
+      "reward_delta": 0.029,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_05",
+      "basic_failure_reasons": [],
+      "pipeline_failure_reasons": []
+    },
+    {
+      "seed": 8007,
+      "basic_reward": 0.777,
+      "pipeline_reward": 0.806,
+      "reward_delta": 0.029,
+      "basic_candidate_id": "cand_01",
+      "pipeline_candidate_id": "cand_05",
+      "basic_failure_reasons": [],
+      "pipeline_failure_reasons": []
+    }
+  ],
+  "notes": [
+    "basic_llm is an evaluation-only prompt-style proxy that selects the first legal candidate without verifier reranking.",
+    "sft_policy is an evaluation-only SFT-style safety ranker over the same candidate set.",
+    "full_polyguard_pipeline runs the orchestrated LLM+bandit stack and scores through the same verifier."
+  ]
+}

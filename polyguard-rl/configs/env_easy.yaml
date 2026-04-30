@@ -1,0 +1,5 @@
+env:
+  difficulty: easy
+  max_steps: 3
+  dosing_enabled: false
+  uncertainty_noise: 0.05

@@ -1,0 +1,16 @@
+models:
+  baseline_1_5b:
+    provider: hf
+    model: Qwen/Qwen2.5-0.5B-Instruct
+  baseline_small:
+    provider: hf
+    model: Qwen/Qwen2.5-1.5B-Instruct
+  baseline_mid:
+    provider: hf
+    model: Qwen/Qwen2.5-3B-Instruct
+  frontier:
+    provider: hf
+    model: Qwen/Qwen2.5-7B-Instruct
+  frontier_14b:
+    provider: hf
+    model: Qwen/Qwen2.5-14B-Instruct

@@ -1,0 +1,61 @@
+{
+  "status": "running",
+  "started_at": 1777180786.0648105,
+  "finished_at": null,
+  "commands": [
+    {
+      "args": [
+        "python",
+        "scripts/bootstrap_data.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.507
+    },
+    {
+      "args": [
+        "python",
+        "scripts/build_training_corpus.py",
+        "--profile",
+        "massive",
+        "--with-local",
+        "--with-synthetic",
+        "--with-hf"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 3.695
+    },
+    {
+      "args": [
+        "python",
+        "scripts/train_sft_trl.py",
+        "--model-id",
+        "Qwen/Qwen2.5-3B-Instruct",
+        "--dataset-path",
+        "data/processed/training_corpus_sft.json",
+        "--output-dir",
+        "checkpoints/sweeps/qwen-qwen2-5-3b-instruct",
+        "--report-path",
+        "outputs/reports/sweeps/qwen-qwen2-5-3b-instruct/sft_trl_run.json",
+        "--epochs",
+        "2",
+        "--max-steps",
+        "0",
+        "--batch-size",
+        "2",
+        "--max-seq-len",
+        "512",
+        "--learning-rate",
+        "2e-05",
+        "--use-unsloth"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 737.28
+    }
+  ],
+  "artifact_repo_id": "adithya9903/polyguard-openenv-training-3b-artifacts",
+  "training_mode": "full",
+  "model_sweep": [
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "source": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/outputs/reports/hf_training_status.json"
+}

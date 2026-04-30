@@ -1,0 +1,5 @@
+{
+  "num_samples": 180,
+  "status": "trained",
+  "model_path": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/outputs/models/graph_model.pkl"
+}

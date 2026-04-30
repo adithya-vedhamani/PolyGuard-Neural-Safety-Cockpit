@@ -1,0 +1,6 @@
+{
+  "dataset_size": 120.0,
+  "status": "trained",
+  "train_mae": 0.0025,
+  "model_path": "outputs/models/dose_model.pkl"
+}

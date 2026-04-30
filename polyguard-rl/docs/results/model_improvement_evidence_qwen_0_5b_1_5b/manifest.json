@@ -1,0 +1,193 @@
+{
+  "status": "ok",
+  "generated_at_unix": 1777182610.685568,
+  "source_docs_dir": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/submission_evidence_qwen_0_5b_1_5b",
+  "docs_dir": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b",
+  "report_dir": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/outputs/reports/model_improvement_evidence/qwen_0_5b_1_5b",
+  "bundle_zip": "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/submission_bundle/qwen_0_5b_1_5b_model_improvement_evidence.zip",
+  "training_commands_run": false,
+  "chart_count": 21,
+  "chart_index": [
+    {
+      "id": "qwen_0_5b_sft_training_loss",
+      "title": "Qwen 0.5B + Bandits SFT Training Loss",
+      "category": "training_loss",
+      "path": "charts/training_loss/qwen_0_5b_sft_training_loss.png",
+      "source": "charts/generated/qwen_0_5b_sft_training_loss.png"
+    },
+    {
+      "id": "qwen_1_5b_sft_training_loss",
+      "title": "Qwen 1.5B + Bandits SFT Training Loss",
+      "category": "training_loss",
+      "path": "charts/training_loss/qwen_1_5b_sft_training_loss.png",
+      "source": "charts/generated/qwen_1_5b_sft_training_loss.png"
+    },
+    {
+      "id": "qwen_0_5b_vs_1_5b_sft_loss_comparison",
+      "title": "Qwen 0.5B + Bandits vs 1.5B + Bandits SFT Loss",
+      "category": "training_loss",
+      "path": "charts/training_loss/qwen_0_5b_vs_1_5b_sft_loss_comparison.png",
+      "source": "charts/generated/qwen_0_5b_vs_1_5b_sft_loss_comparison.png"
+    },
+    {
+      "id": "qwen_0_5b_vs_1_5b_token_accuracy",
+      "title": "Qwen 0.5B + Bandits vs 1.5B + Bandits Token Accuracy",
+      "category": "training_accuracy",
+      "path": "charts/training_accuracy/qwen_0_5b_vs_1_5b_sft_token_accuracy_comparison.png",
+      "source": "charts/generated/qwen_0_5b_vs_1_5b_sft_token_accuracy_comparison.png"
+    },
+    {
+      "id": "qwen_sft_runtime",
+      "title": "Qwen + Bandits SFT Runtime",
+      "category": "training_runtime",
+      "path": "charts/training_runtime/qwen_0_5b_1_5b_sft_runtime.png",
+      "source": "charts/generated/qwen_0_5b_1_5b_sft_runtime.png"
+    },
+    {
+      "id": "sft_vs_grpo_reward",
+      "title": "SFT Baseline vs GRPO + Bandits Reward",
+      "category": "sft_vs_grpo",
+      "path": "charts/sft_vs_grpo/sft_vs_grpo_reward.png",
+      "source": "charts/local_available_combined/sft_vs_grpo_reward.png"
+    },
+    {
+      "id": "grpo_reward_curves",
+      "title": "GRPO + Bandits Reward Curves",
+      "category": "grpo_training",
+      "path": "charts/grpo_training/grpo_reward_curves.png",
+      "source": "charts/local_available_combined/grpo_reward_curves.png"
+    },
+    {
+      "id": "qwen_model_sft_loss",
+      "title": "Qwen + Bandits Model SFT Loss Comparison",
+      "category": "model_comparison",
+      "path": "charts/model_comparison/qwen_model_sft_loss.png",
+      "source": "charts/local_available_combined/qwen_model_sft_loss.png"
+    },
+    {
+      "id": "qwen_model_sft_reward",
+      "title": "Qwen + Bandits Model SFT Reward Comparison",
+      "category": "model_comparison",
+      "path": "charts/model_comparison/qwen_model_sft_reward.png",
+      "source": "charts/local_available_combined/qwen_model_sft_reward.png"
+    },
+    {
+      "id": "qwen_model_grpo_reward",
+      "title": "Qwen + Bandits Model GRPO Reward Comparison",
+      "category": "model_comparison",
+      "path": "charts/model_comparison/qwen_model_grpo_reward.png",
+      "source": "charts/local_available_combined/qwen_model_grpo_reward.png"
+    },
+    {
+      "id": "policy_ablation_avg_reward",
+      "title": "Without Bandits vs With Bandits Reward",
+      "category": "policy_ablation",
+      "path": "charts/policy_ablation/policy_ablation_avg_reward.png",
+      "source": "charts/generated/policy_ablation_avg_reward.png"
+    },
+    {
+      "id": "policy_ablation_legality",
+      "title": "Policy Ablation Legality",
+      "category": "policy_ablation",
+      "path": "charts/policy_ablation/policy_ablation_legality.png",
+      "source": "charts/generated/policy_ablation_legality.png"
+    },
+    {
+      "id": "policy_stack_avg_reward",
+      "title": "Without Bandits vs With Bandits Policy Stack Reward",
+      "category": "policy_ablation",
+      "path": "charts/policy_ablation/policy_stack_avg_reward.png",
+      "source": "charts/local_available_combined/policy_stack_avg_reward.png"
+    },
+    {
+      "id": "basic_llm_vs_full_pipeline_reward",
+      "title": "Basic LLM vs Full PolyGuard + Bandits Reward",
+      "category": "product_over_basic_llm",
+      "path": "charts/product_over_basic_llm/basic_llm_vs_full_pipeline_reward.png",
+      "source": "charts/generated/basic_llm_vs_full_pipeline_reward.png"
+    },
+    {
+      "id": "basic_llm_vs_full_pipeline_legality",
+      "title": "Basic LLM vs Full PolyGuard + Bandits Legality",
+      "category": "product_over_basic_llm",
+      "path": "charts/product_over_basic_llm/basic_llm_vs_full_pipeline_legality.png",
+      "source": "charts/generated/basic_llm_vs_full_pipeline_legality.png"
+    },
+    {
+      "id": "basic_llm_vs_full_pipeline_delta",
+      "title": "PolyGuard + Bandits Minus Basic Reward By Seed",
+      "category": "product_over_basic_llm",
+      "path": "charts/product_over_basic_llm/basic_llm_vs_full_pipeline_reward_delta_by_seed.png",
+      "source": "charts/generated/basic_llm_vs_full_pipeline_reward_delta_by_seed.png"
+    },
+    {
+      "id": "reward_component_bars",
+      "title": "Reward Function Component Bars",
+      "category": "reward_function",
+      "path": "charts/reward_function/reward_component_bars.png",
+      "source": "charts/generated/reward_component_bars.png"
+    },
+    {
+      "id": "primary_reward_channel_bars",
+      "title": "Primary Reward Channels",
+      "category": "reward_function",
+      "path": "charts/reward_function/primary_reward_channel_bars.png",
+      "source": "charts/generated/primary_reward_channel_bars.png"
+    },
+    {
+      "id": "train_holdout_gap",
+      "title": "Train vs Holdout Reward Gap",
+      "category": "overfit_checks",
+      "path": "charts/overfit_checks/train_holdout_gap.png",
+      "source": "charts/local_available_combined/train_holdout_gap.png"
+    },
+    {
+      "id": "anti_cheat_failure_rates",
+      "title": "Anti-Cheat Failure Rates",
+      "category": "safeguards",
+      "path": "charts/safeguards/anti_cheat_failure_rates.png",
+      "source": "charts/local_available_combined/anti_cheat_failure_rates.png"
+    },
+    {
+      "id": "inference_latency_validity",
+      "title": "Inference Latency and Validity",
+      "category": "inference",
+      "path": "charts/inference/inference_latency_validity.png",
+      "source": "charts/local_available_combined/inference_latency_validity.png"
+    }
+  ],
+  "copied_report_files": [
+    "reports/manifest.json",
+    "reports/submission_summary.json",
+    "reports/basic_llm_vs_polyguard_report.json",
+    "reports/basic_llm_failure_cases.md",
+    "reports/policy_ablation_report.json",
+    "reports/remote_stage_records.json",
+    "reports/hf_status_snapshot.json",
+    "reports/artifact_repo_listing.json",
+    "reports/action_traces.jsonl",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-0-5b-instruct/sft_trl_run.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-0-5b-instruct/run_metadata.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-0-5b-instruct/sft_history.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-0-5b-instruct/postsave_inference_sft.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-0-5b-instruct/availability.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-1-5b-instruct/sft_trl_run.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-1-5b-instruct/run_metadata.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-1-5b-instruct/sft_history.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-1-5b-instruct/postsave_inference_sft.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/reports/runs/qwen-qwen2-5-1-5b-instruct/availability.json",
+    "/Users/daver/Desktop/Meta_Pytorch_OpenEnv_Scaler/polyguard-rl/docs/results/model_improvement_evidence_qwen_0_5b_1_5b/traces/action_traces.jsonl"
+  ],
+  "pending_artifacts": [
+    "Qwen 0.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 0.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 0.5B grpo_training: not_seen_in_status",
+    "Qwen 0.5B policy_ablation: not_seen_in_status",
+    "Qwen 0.5B postsave_inference_grpo.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 1.5B grpo_training: not_seen_in_status",
+    "Qwen 1.5B policy_ablation: not_seen_in_status",
+    "Qwen 1.5B postsave_inference_grpo.json: pending_artifact_upload"
+  ]
+}

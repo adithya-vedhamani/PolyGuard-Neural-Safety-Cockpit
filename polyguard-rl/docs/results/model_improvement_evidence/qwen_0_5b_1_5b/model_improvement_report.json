@@ -1,0 +1,111 @@
+{
+  "status": "ok",
+  "generated_at_unix": 1777182610.680672,
+  "training_commands_run": false,
+  "scope": "Qwen 0.5B + Bandits and Qwen 1.5B + Bandits evidence only; Qwen 3B can be added after GRPO artifacts land.",
+  "judge": "PolyGuard verifier/reward system",
+  "models": [
+    {
+      "label": "Qwen 0.5B",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "statuses": {
+        "sft_training": "artifact_available",
+        "sft_postsave_inference": "artifact_available",
+        "grpo_training": "not_seen_in_status",
+        "grpo_postsave_inference": "not_seen_in_status",
+        "policy_ablation": "not_seen_in_status"
+      },
+      "sft_first_loss": 3.0856,
+      "sft_last_loss": 0.0626,
+      "sft_loss_delta": 3.023,
+      "sft_loss_reduction_pct": 97.97,
+      "sft_verifier_reward": 0.726,
+      "sft_latency_seconds": 1.839
+    },
+    {
+      "label": "Qwen 1.5B",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "statuses": {
+        "sft_training": "artifact_available",
+        "sft_postsave_inference": "artifact_available",
+        "grpo_training": "not_seen_in_status",
+        "grpo_postsave_inference": "not_seen_in_status",
+        "policy_ablation": "not_seen_in_status"
+      },
+      "sft_first_loss": 2.9686,
+      "sft_last_loss": 0.0681,
+      "sft_loss_delta": 2.9005,
+      "sft_loss_reduction_pct": 97.71,
+      "sft_verifier_reward": 0.726,
+      "sft_latency_seconds": 2.158
+    }
+  ],
+  "product_over_basic_llm": {
+    "pipeline_minus_basic_reward_delta": 0.043,
+    "policy_summaries": {
+      "basic_llm": {
+        "episodes": 8,
+        "avg_reward": 0.762,
+        "avg_latency_seconds": 0.0038,
+        "legality_rate": 1.0,
+        "exploit_or_failure_rate": 0.25,
+        "candidate_diversity": 1
+      },
+      "sft_policy": {
+        "episodes": 8,
+        "avg_reward": 0.818,
+        "avg_latency_seconds": 0.0013,
+        "legality_rate": 1.0,
+        "exploit_or_failure_rate": 0.0,
+        "candidate_diversity": 2
+      },
+      "full_polyguard_pipeline": {
+        "episodes": 8,
+        "avg_reward": 0.805,
+        "avg_latency_seconds": 0.3727,
+        "legality_rate": 1.0,
+        "exploit_or_failure_rate": 0.0,
+        "candidate_diversity": 2
+      }
+    }
+  },
+  "policy_ablation": {
+    "status": "ok",
+    "llm_only_avg_reward": 0.772,
+    "bandit_only_avg_reward": 0.78,
+    "llm_bandit_avg_reward": 0.765,
+    "llm_bandit_minus_llm_only": -0.007
+  },
+  "pending_artifacts": [
+    "Qwen 0.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 0.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 0.5B grpo_training: not_seen_in_status",
+    "Qwen 0.5B policy_ablation: not_seen_in_status",
+    "Qwen 0.5B postsave_inference_grpo.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_history.json: pending_artifact_upload",
+    "Qwen 1.5B grpo_postsave_inference: not_seen_in_status",
+    "Qwen 1.5B grpo_training: not_seen_in_status",
+    "Qwen 1.5B policy_ablation: not_seen_in_status",
+    "Qwen 1.5B postsave_inference_grpo.json: pending_artifact_upload"
+  ],
+  "chart_categories": [
+    "grpo_training",
+    "inference",
+    "model_comparison",
+    "overfit_checks",
+    "policy_ablation",
+    "product_over_basic_llm",
+    "reward_function",
+    "safeguards",
+    "sft_vs_grpo",
+    "training_accuracy",
+    "training_loss",
+    "training_runtime"
+  ],
+  "safeguards": [
+    "All actions are scored through the PolyGuard verifier instead of trusting raw LLM text.",
+    "Reward values are clamped and rounded to three decimals in [0.001, 0.999].",
+    "Legality, anti-cheat, candidate alignment, process fidelity, and reward-channel breakdowns are logged.",
+    "Remote-completed but not uploaded GRPO artifacts are marked pending instead of fabricating curves."
+  ]
+}

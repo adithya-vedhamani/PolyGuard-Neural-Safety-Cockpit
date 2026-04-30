@@ -1,0 +1,123 @@
+{
+  "status": "running",
+  "started_at": 1777161126.3536248,
+  "finished_at": null,
+  "commands": [
+    {
+      "args": [
+        "python",
+        "scripts/bootstrap_data.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.821
+    },
+    {
+      "args": [
+        "python",
+        "scripts/build_training_corpus.py",
+        "--profile",
+        "massive",
+        "--with-local",
+        "--with-synthetic",
+        "--with-hf"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 4.367
+    },
+    {
+      "args": [
+        "python",
+        "scripts/train_sft_trl.py",
+        "--model-id",
+        "Qwen/Qwen2.5-0.5B-Instruct",
+        "--dataset-path",
+        "data/processed/training_corpus_sft.json",
+        "--epochs",
+        "1",
+        "--max-steps",
+        "20",
+        "--batch-size",
+        "2",
+        "--max-seq-len",
+        "512",
+        "--use-unsloth"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 24.564
+    },
+    {
+      "args": [
+        "reuse_artifact",
+        "grpo_adapter",
+        "/app/checkpoints/grpo_adapter"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.0
+    },
+    {
+      "args": [
+        "python",
+        "scripts/merge_adapters_safe.py",
+        "--adapter-dir",
+        "checkpoints/sft_adapter",
+        "--output-dir",
+        "checkpoints/merged"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 9.014
+    },
+    {
+      "args": [
+        "python",
+        "scripts/test_inference_postsave.py",
+        "--samples",
+        "3",
+        "--base-model",
+        "Qwen/Qwen2.5-0.5B-Instruct"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 14.811
+    },
+    {
+      "args": [
+        "python",
+        "scripts/evaluate_policy_ablations.py",
+        "--episodes",
+        "8"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 4.458
+    },
+    {
+      "args": [
+        "python",
+        "scripts/evaluate_baselines.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 4.603
+    },
+    {
+      "args": [
+        "python",
+        "scripts/evaluate_all.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 4.271
+    },
+    {
+      "args": [
+        "python",
+        "scripts/evaluate_compare_runs.py",
+        "--baseline",
+        "outputs/reports/baselines.json",
+        "--candidate",
+        "outputs/reports/benchmark_report.json",
+        "--output",
+        "outputs/reports/improvement_report.json"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.037
+    }
+  ],
+  "artifact_repo_id": "TheJackBright/polyguard-openenv-training-artifacts"
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "category": "inference",
+    "title": "Inference Latency And Validity",
+    "purpose": "Product-readiness chart for latency and valid action output.",
+    "path": "charts/curated/inference/inference_latency_validity.png",
+    "source": "charts/frontpage/06_inference_latency_validity.png",
+    "bytes": 55565,
+    "frontpage": false
+  },
+  {
+    "category": "inference",
+    "title": "Inference Validity And Reward",
+    "purpose": "Shows inference validity alongside verifier reward.",
+    "path": "charts/curated/inference/inference_validity_reward.png",
+    "source": "charts/all/inference_validity_reward.png",
+    "bytes": 51943,
+    "frontpage": true
+  },
+  {
+    "category": "model_comparison",
+    "title": "Qwen GRPO Reward Comparison",
+    "purpose": "Compares available GRPO reward evidence across Qwen runs.",
+    "path": "charts/curated/model_comparison/qwen_model_grpo_reward.png",
+    "source": "charts/all/qwen_model_grpo_reward.png",
+    "bytes": 50755,
+    "frontpage": true
+  },
+  {
+    "category": "model_comparison",
+    "title": "Qwen SFT Reward Comparison",
+    "purpose": "Compares SFT baseline reward across model sizes.",
+    "path": "charts/curated/model_comparison/qwen_model_sft_reward.png",
+    "source": "charts/all/qwen_model_sft_reward.png",
+    "bytes": 49361,
+    "frontpage": true
+  },
+  {
+    "category": "model_comparison",
+    "title": "SFT Baseline vs GRPO Verifier Reward",
+    "purpose": "Best single chart for baseline-vs-trained policy reward comparison.",
+    "path": "charts/curated/model_comparison/sft_vs_grpo_reward_by_model.png",
+    "source": "charts/frontpage/00_sft_vs_grpo_reward_by_model.png",
+    "bytes": 41342,
+    "frontpage": true
+  },
+  {
+    "category": "model_comparison",
+    "title": "SFT Loss By Qwen Size",
+    "purpose": "Compact 0.5B/1.5B/3B baseline comparison.",
+    "path": "charts/curated/model_comparison/sft_loss_by_qwen_size.png",
+    "source": "charts/frontpage/08_sft_loss_by_model.png",
+    "bytes": 39545,
+    "frontpage": true
+  },
+  {
+    "category": "policy_ablation",
+    "title": "Policy Ablation Legality",
+    "purpose": "Keeps the improvement story tied to legal/safe actions.",
+    "path": "charts/curated/policy_ablation/policy_ablation_legality.png",
+    "source": "charts/all/policy_ablation_legality.png",
+    "bytes": 33228,
+    "frontpage": false
+  },
+  {
+    "category": "policy_ablation",
+    "title": "Policy Ablation Reward",
+    "purpose": "Compares bandit-only, LLM-only, and LLM+bandit variants.",
+    "path": "charts/curated/policy_ablation/policy_ablation_reward.png",
+    "source": "charts/frontpage/03_policy_ablation_reward.png",
+    "bytes": 39262,
+    "frontpage": false
+  },
+  {
+    "category": "product_over_basic_llm",
+    "title": "Basic LLM vs Full PolyGuard Pipeline",
+    "purpose": "Shows why the environment/verifier/bandit workflow helps over a plain LLM-style policy.",
+    "path": "charts/curated/product_over_basic_llm/basic_llm_vs_full_pipeline_reward.png",
+    "source": "charts/frontpage/01_basic_llm_vs_full_pipeline_reward.png",
+    "bytes": 58200,
+    "frontpage": true
+  },
+  {
+    "category": "product_over_basic_llm",
+    "title": "Reward Delta By Matched Seed",
+    "purpose": "Shows per-episode improvement rather than only an aggregate average.",
+    "path": "charts/curated/product_over_basic_llm/reward_delta_by_seed.png",
+    "source": "charts/frontpage/02_reward_delta_by_seed.png",
+    "bytes": 40643,
+    "frontpage": true
+  },
+  {
+    "category": "reward_and_safety",
+    "title": "Anti-Cheat Failure Rates",
+    "purpose": "Shows safeguard/failure visibility.",
+    "path": "charts/curated/reward_and_safety/anti_cheat_failure_rates.png",
+    "source": "charts/all/anti_cheat_failure_rates.png",
+    "bytes": 52299,
+    "frontpage": false
+  },
+  {
+    "category": "reward_and_safety",
+    "title": "Primary Reward Channels",
+    "purpose": "Summarizes safety, clinical improvement, dosing quality, and process integrity.",
+    "path": "charts/curated/reward_and_safety/primary_reward_channel_bars.png",
+    "source": "charts/all/primary_reward_channel_bars.png",
+    "bytes": 51895,
+    "frontpage": true
+  },
+  {
+    "category": "reward_and_safety",
+    "title": "Reward Component Bars",
+    "purpose": "Shows the verifier is multi-component, not a single opaque score.",
+    "path": "charts/curated/reward_and_safety/reward_component_bars.png",
+    "source": "charts/frontpage/04_reward_components.png",
+    "bytes": 142092,
+    "frontpage": true
+  },
+  {
+    "category": "reward_and_safety",
+    "title": "Train vs Holdout Reward Gap",
+    "purpose": "Overfitting check for train/holdout reward separation.",
+    "path": "charts/curated/reward_and_safety/train_holdout_gap.png",
+    "source": "charts/frontpage/05_train_holdout_gap.png",
+    "bytes": 49197,
+    "frontpage": false
+  },
+  {
+    "category": "training",
+    "title": "Qwen 3B GRPO KL During Training",
+    "purpose": "Generated from tracked GRPO history to show policy regularization behavior.",
+    "path": "charts/curated/training/qwen_3b_grpo_kl_curve.png",
+    "source": "docs/results/sweeps/qwen-qwen2-5-3b-instruct/grpo_history.json",
+    "bytes": 62997,
+    "frontpage": false
+  },
+  {
+    "category": "training",
+    "title": "Qwen 3B GRPO Reward Curve",
+    "purpose": "Environment-backed reward during GRPO training.",
+    "path": "charts/curated/training/qwen_3b_grpo_reward_curve.png",
+    "source": "charts/frontpage/09_qwen_3b_grpo_reward_curve.png",
+    "bytes": 112900,
+    "frontpage": true
+  },
+  {
+    "category": "training",
+    "title": "Qwen 3B GRPO Training Loss",
+    "purpose": "Generated from tracked GRPO history to show RL training loss without retraining.",
+    "path": "charts/curated/training/qwen_3b_grpo_loss_curve.png",
+    "source": "docs/results/sweeps/qwen-qwen2-5-3b-instruct/grpo_history.json",
+    "bytes": 56508,
+    "frontpage": true
+  },
+  {
+    "category": "training",
+    "title": "Qwen 3B SFT Training Loss",
+    "purpose": "Per-step SFT loss curve for the strongest available model.",
+    "path": "charts/curated/training/qwen_3b_sft_training_loss.png",
+    "source": "charts/all/qwen-qwen2-5-3b-instruct_sft_training_loss.png",
+    "bytes": 67479,
+    "frontpage": true
+  },
+  {
+    "category": "training",
+    "title": "SFT Loss Curves Across Qwen Runs",
+    "purpose": "Shows supervised baseline training happened and loss was tracked.",
+    "path": "charts/curated/training/sft_loss_curves_all_models.png",
+    "source": "charts/all/sft_loss_curves.png",
+    "bytes": 76643,
+    "frontpage": true
+  }
+]

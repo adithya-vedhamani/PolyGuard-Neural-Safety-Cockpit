@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "model_source": "merged",
+  "model_load_error": "",
+  "samples": 1,
+  "valid_rate": 1.0,
+  "avg_env_reward": 0.717,
+  "avg_latency_seconds": 5.523,
+  "results": [
+    {
+      "idx": 0,
+      "prompt": "{\"instruction\": \"Choose one candidate_id and justify briefly.\", \"patient_id\": \"patient_123\", \"candidate_ids\": [\"cand_01\", \"cand_02\", \"cand_03\", \"cand_04\", \"cand_08\", \"cand_09\", \"cand_10\"], \"format\": \"candidate_id=<cand_xx>; rationale=<text>\"}",
+      "completion": "}\n\nSure, I can help you choose a candidate ID based on the information provided. Please provide me with the list of candidate IDs and their respective rationales so that I can make an informed decision. If there are multiple candidates with similar rationales, please let me know which one aligns best with your preferences or needs. Additionally, if you have any specific criteria for choosing a candidate (e.g",
+      "candidate_id": null,
+      "selected_candidate": "cand_01",
+      "env_reward": 0.717,
+      "latency_seconds": 5.523,
+      "done": true,
+      "valid": true,
+      "termination_reason": "exploit_detection"
+    }
+  ]
+}
